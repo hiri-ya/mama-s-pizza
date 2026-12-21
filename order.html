@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build Your Order | Mama's Pizza</title>
+    <meta name="description" content="Build a sample Mama's Pizza order with pizza customizations, sides, and drinks." />
+    <link rel="icon" type="image/png" href="pizza%20(1).png" />
+    <link rel="stylesheet" href="order.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="menu">
+      <header>
+        <div class="announcement">
+          <p>AUTHENTIC ITALY, A LOVE OF LOVE — ONE PIECE AT A TIME.</p>
+        </div>
+        <nav class="navbar">
+          <div class="logo">
+            <img src="pizza (1).png" alt="logo" />
+            <h2>Mama's <span>pizza</span></h2>
+          </div>
+          <ul class="nav-links">
+            <li><a href="mamas.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+    </section>
+    <section class="hero">
+      <div class="overlay">
+        <p class="tagline">YOUR TABLE. YOUR FAVORITES.</p>
+        <h1>
+          BUILD YOUR<br />
+          PERFECT MEAL
+        </h1>
+        <p>
+          Choose your favorites, customize your meal, and let us take care of
+          the delicious part.
+        </p>
+        <p id="tag">12-inch pizzas. 48-hour dough. Made with amore.</p>
+      </div>
+      <img src="Tap ❤️ for more !.jpeg" alt="main image" class="main-image" />
+    </section>
+    <section class="types">
+      <div class="item">
+        <button class="typ" data-target="base">1</button>
+        <p>Meal</p>
+      </div>
+      <div class="item">
+        <button class="typ" data-target="pizza">2</button>
+        <p>Pizza</p>
+      </div>
+      <div class="item">
+        <button class="typ" data-target="sides">3</button>
+        <p>Sides</p>
+      </div>
+      <div class="item">
+        <button class="typ" data-target="drinks">4</button>
+        <p>Drinks</p>
+      </div>
+      <div class="item">
+        <button class="typ" data-target="review">5</button>
+        <p>Review</p>
+      </div>
+    </section>
+    <section class="base" id="base">
+      <h1>A little me-time or a full table?</h1>
+      <div class="main">
+        <div class="gp" data-price="14">
+          <img
+            src="EASY RECIPE for Classic Margherita Pizza Download_ - Etsy.jpeg"
+          />
+          <div class="rad">
+            <div>
+              <h2>Solo Meal</h2>
+            </div>
+            <p class="bold">From $14</p>
+          </div>
+          <p id="exp">A meal for one person.</p>
+          <p class="small">1 x 12-inch pizza</p>
+          <button class="meal-choice" data-meal="Solo">choose Solo Meal</button>
+        </div>
+        <div class="gp" data-price="28">
+          <div class="du">
+            <img
+              src="EASY RECIPE for Classic Margherita Pizza Download_ - Etsy.jpeg"
+            />
+            <img src="Cheesy Pepperoni pizza pull.jpeg" />
+          </div>
+          <div class="rad">
+            <div>
+              <h2>Sharing Meal</h2>
+            </div>
+            <p class="bold">From $28</p>
+          </div>
+          <p id="exp">A meal to enjoy with someone.</p>
+          <p class="small">2 x 12-inch pizza</p>
+          <button class="meal-choice" data-meal="Sharing">
+            Choose Sharing Meal
+          </button>
+        </div>
+        <div class="gp" data-price="56">
+          <div class="gimg">
+            <img
+              src="EASY RECIPE for Classic Margherita Pizza Download_ - Etsy.jpeg"
+            />
+            <img src="Cheesy Pepperoni pizza pull.jpeg" />
+            <img
+              src="BBQ Chicken Pizza 🍕 Easy Homemade Barbecue Chicken Pizza Recipe.jpeg"
+            />
+            <img src="Colorful Homemade Vegetable Pizza 🫑🍕.jpeg" />
+          </div>
+          <div class="rad">
+            <div>
+              <h2>Family Meal</h2>
+            </div>
+            <p class="bold">From $56</p>
+          </div>
+          <p>A meal designed for sharing with family or friends.</p>
+          <div class="onel">
+            <p class="small">4 x 12-inch pizza</p>
+          </div>
+          <button class="meal-choice" data-meal="Family">
+            Choose Family Meal
+          </button>
+        </div>
+      </div>
+      <p class="lines">
+        Meal prices include Margherita pizzas. Premium pizzas, extras, sides and
+        drinks are priced separately.
+      </p>
+    </section>
+
+    <section class="pizza" id="pizza">
+      <div class="page">
+        <div class="one">
+          <p class="onep">02</p>
+          <h1>Make it your pizza</h1>
+        </div>
+        <p id="basic">
+          Mix your favorites within your meal's pizza allowance. All pizzas are
+          12-inch.
+        </p>
+        <div class="para">
+          <p id="pizza-count">No meal selected</p>
+          <p id="lyu">Remove</p>
+        </div>
+        <div class="whole">
+          <div class="make" data-name="Margherita" data-price="14">
+            <img
+              src="EASY RECIPE for Classic Margherita Pizza Download_ - Etsy.jpeg"
+            />
+            <div class="mar">
+              <p class="catagory">THE CLASSIC. VEGETARIAN</p>
+              <div class="la">
+                <h1>Margherita</h1>
+                <p>$14</p>
+              </div>
+              <p>San Marzano tomato, fior di latte, basil, olive oil</p>
+            </div>
+            <div class="star">
+              <p>Included in meal</p>
+              <div class="but">
+                <button class="remove-pizza" type="button" aria-label="Remove Margherita from your order">Remove</button>
+                <button class="quantity" type="button">0</button>
+                <button class="plus" type="button">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="make" data-name="Pepperoni" data-price="17">
+            <img src="Cheesy Pepperoni pizza pull.jpeg" />
+            <div class="mar">
+              <p class="catagory">MAMA'S FAVORITE</p>
+              <div class="la">
+                <h1>Pepperoni</h1>
+                <p>$17</p>
+              </div>
+              <p>Tomato, mozzarella, pepperoni, oregano and other</p>
+            </div>
+            <div class="star">
+              <p>+$3 per pizza</p>
+              <div class="but">
+                <button class="remove-pizza" type="button" aria-label="Remove Pepperoni from your order">Remove</button>
+                <button class="quantity" type="button">0</button>
+                <button class="plus" type="button">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="make" data-name="Chicken BBQ" data-price="18">
+            <img
+              src="BBQ Chicken Pizza 🍕 Easy Homemade Barbecue Chicken Pizza Recipe.jpeg"
+            />
+            <div class="mar">
+              <p class="catagory">A LITTLE SMOKY</p>
+              <div class="la">
+                <h1>Chicken BBQ</h1>
+                <p>$18</p>
+              </div>
+              <p>Roast chicken, BBQ sauce, mozzarella, red onion</p>
+            </div>
+
+            <div class="star">
+              <p>+$4 per pizza</p>
+              <div class="but">
+                <button class="remove-pizza" type="button" aria-label="Remove Chicken BBQ from your order">Remove</button>
+                <button class="quantity" type="button">0</button>
+                <button class="plus" type="button">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="make" data-name="Veggie" data-price="16">
+            <img src="Colorful Homemade Vegetable Pizza 🫑🍕.jpeg" />
+            <div class="mar">
+              <p class="catagory">FROM THE GARDEN</p>
+              <div class="la">
+                <h1>Veggie</h1>
+                <p>$16</p>
+              </div>
+              <p>Tomato, mozzarella, peppers, mushrooms, olives, courgette</p>
+            </div>
+            <div class="star">
+              <p>+$2 per pizza</p>
+              <div class="but">
+                <button class="remove-pizza" type="button" aria-label="Remove Veggie from your order">Remove</button>
+                <button class="quantity" type="button">0</button>
+                <button class="plus" type="button">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="this">
+          <h2>Your pizza, your way.</h2>
+          <p>
+            These preferences apply to every pizza in your meal. Extras are
+            priced per pizza.
+          </p>
+          <p id="preference-help" class="preference-help" role="status" aria-live="polite" hidden></p>
+          <p class="prefer">CRUST</p>
+          <div class="cheese" data-preference="crust">
+            <button class="clas">Classic</button>
+            <button class="class">Thin</button>
+          </div>
+          <p class="prefer">CHEESE</p>
+          <div class="cheese" data-preference="cheese">
+            <button class="clas">Regular mozzarella</button>
+            <button class="class">Extra mozzarella +$2</button>
+            <button class="class">No cheese</button>
+          </div>
+          <p class="prefer">EXTRA TOPPINGS</p>
+          <div class="cheese" data-preference="extra toppings">
+            <button class="class">Mushrooms +$1</button>
+            <button class="class">Olive +$1</button>
+            <button class="class">Fresh Basil.free</button>
+          </div>
+        </div>
+        <div id="sides">
+          <div class="one">
+            <p class="onep">03</p>
+            <h1>A little on the side</h1>
+          </div>
+          <p id="basic">A delicious extra for the table. Entirely optional.</p>
+          <div class="whole">
+            <div
+              class="make"
+              data-type="side"
+              data-name="Garlic Bread"
+              data-price="6"
+            >
+              <img
+                src="🧄✨ Cheesy Garlic Bread Lovers, This One’s for….jpeg"
+              />
+              <div class="mar">
+                <h1>Garlic Bread</h1>
+                <p>Garlic butter, parsley, sea salt</p>
+                <div class="star">
+                  <p>$6</p>
+                  <div class="but">
+                    <button class="minus" type="button">-</button>
+                    <button class="quantity" type="button">0</button>
+                    <button class="plus" type="button">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="make"
+              data-type="side"
+              data-name="Caprese Salad"
+              data-price="9"
+            >
+              <img src="Classic Caprese Salad Recipe - Savorly Kitchen.jpeg" />
+              <div class="mar">
+                <h1>Caprese Salad</h1>
+                <p>Tomato, mozzarella, basil</p>
+                <div class="star">
+                  <p>$9</p>
+                  <div class="but">
+                    <button class="minus" type="button">-</button>
+                    <button class="quantity" type="button">0</button>
+                    <button class="plus" type="button">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="drinks">
+            <div class="one">
+              <p class="onep">04</p>
+              <h1>Something to sip</h1>
+            </div>
+            <p id="basic">Pick your pour, choose a size, and make it a meal.</p>
+            <div class="whole">
+              <div class="make" data-type="drink" data-name="House Lemonade">
+                <img src="Homemade Lemonade Recipe.jpeg" />
+                <div class="mar">
+                  <h1>House Lemonade</h1>
+                  <p>Fresh lemon, sparkling water, cane sugar</p>
+                  <div class="ml">
+                    <button class="clas" data-size="350ml" data-price="4">
+                      350ml · $4
+                    </button>
+                    <button class="class" data-size="500ml" data-price="5">
+                      500ml · $5
+                    </button>
+                  </div>
+                  <div class="star">
+                    <p>Freshly poured</p>
+                    <div class="but">
+                      <button class="minus" type="button">-</button>
+                      <button class="quantity" type="button">0</button>
+                      <button class="plus" type="button">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="make" data-type="drink" data-name="Peach Iced Tea">
+                <img
+                  src="Spiked Peach Iced Tea_ Sweet tea with a boozy… (2).jpeg"
+                />
+                <div class="mar">
+                  <h1>Peach Iced Tea</h1>
+                  <p>Black tea, peach puree, lemon</p>
+                  <div class="ml">
+                    <button class="clas" data-size="350ml" data-price="4">
+                      350ml · $4
+                    </button>
+                    <button class="class" data-size="500ml" data-price="5">
+                      500ml · $5
+                    </button>
+                  </div>
+                  <div class="star">
+                    <p>Freshly poured</p>
+                    <div class="but">
+                      <button class="minus" type="button">-</button>
+                      <button class="quantity" type="button">0</button>
+                      <button class="plus" type="button">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="that">
+              <h3>Good food for every table.</h3>
+              <p>
+                Please tell our team about allergies before ordering. Our
+                kitchen handles wheat, milk, eggs, soy, and nuts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sides">
+        <div class="side">
+          <div class="new">
+            <h1>Your perfect meal</h1>
+            <p>A little Italy, made just for you.</p>
+          </div>
+
+          <div class="try">
+            <div class="no">
+              <p id="tryp">Your order</p>
+              <p id="item-count">0 items</p>
+            </div>
+
+            <!-- Selected meal -->
+            <div id="meal-summary"></div>
+
+            <!-- Selected pizzas and sides -->
+            <div id="order-items"></div>
+          </div>
+
+          <!-- Empty order message -->
+          <div id="empty-order">
+            <p>Your order is empty.</p>
+            <p>Choose a pizza to get started.</p>
+          </div>
+
+          <div class="in">
+            <div class="line">
+              <p>Subtotal</p>
+              <p id="subtotal">$0.00</p>
+            </div>
+            <p class="po">
+              Taxes and any delivery fee are calculated at checkout.
+            </p>
+            <button class="last" id="go-to-checkout" aria-describedby="checkout-hint" disabled>
+              Continue to checkout
+            </button>
+            <p class="cho" id="checkout-hint" role="status" aria-live="polite">
+              Choose from our pizzas, sides, and drinks to build your order.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="side2">
+        <h3>Good things take good dough.</h3>
+        <p>
+          Slow-fermented for 48 hours. Handmade to order.<br />
+          Always worth gathering for.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="gp2">
+        <div class="fo">
+          <div class="logo1">
+            <img src="pizza (1) (1).png" alt="logo" />
+            <h2>Mama's <span>Pizza</span></h2>
+          </div>
+          <p>Handmade pizza. Full hearts. Good times around the table.</p>
+          <div class="social-icons">
+            <a href="https://facebook.com/">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com/">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+        <div class="sec">
+          <h3>Explore</h3>
+          <p>Home</p>
+          <p>Menu</p>
+          <p>About</p>
+          <p>contact</p>
+        </div>
+        <div class="third">
+          <h3>COME ON OVER</h3>
+          <p>Addis Ababa, Ethiopia</p>
+          <p>+251 9XX XXX XXX</p>
+          <p>ciao@mamaspizza.example</p>
+        </div>
+        <div class="fourth">
+          <h3>FRESH FROM THE OVEN</h3>
+          <p>Mon-Thu 12-9pm</p>
+          <p>Fri-Sat 12-10pm</p>
+          <p>Sunday 12-8pm</p>
+          <p id="single">There's always a seat.</p>
+        </div>
+      </div>
+      <div class="foot">
+        <p>© 2026 Mama’s Pizza. Made with amore.</p>
+        <p>Illustrative restaurant concept. Not a real business</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

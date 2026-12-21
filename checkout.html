@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Mama's Pizza Demo</title>
+    <meta name="description" content="Review a sample order in the Mama's Pizza demo checkout. No payment is processed or order placed." />
+    <link rel="icon" type="image/png" href="pizza%20(1).png" />
+    <link rel="stylesheet" href="check.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="check">
+      <header>
+        <div class="announcement">
+          <p>AUTHENTIC ITALY, A LOVE OF LOVE — ONE PIECE AT A TIME.</p>
+        </div>
+        <nav class="navbar">
+          <div class="logo">
+            <img src="pizza (1).png" alt="logo" />
+            <h2>Mama's <span>pizza</span></h2>
+          </div>
+          <ul class="nav-links">
+            <li><a href="mamas.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <button id="order-now" class="order">Order Now</button>
+          </ul>
+        </nav>
+      </header>
+      <section class="checkout">
+        <div class="gp">
+          <button class="back">< Back to your meal</button>
+          <p class="pop">ONE LAST STEP TO SOMETHING GOOD.</p>
+          <h1>Let's bring it to the table.</h1>
+          <p class="chop">
+            Choose how you'll enjoy your meal. We'll take care of that.
+          </p>
+        </div>
+      </section>
+      <section class="lined">
+        <div class="star">
+          <div class="otd">
+            <button>1</button>
+            <p>Build your meal</p>
+          </div>
+          <div class="ott">
+            <button>2</button>
+            <p>Checkout</p>
+          </div>
+          <div class="ott">
+            <button>3</button>
+            <p>Enjoy your meal</p>
+          </div>
+        </div>
+      </section>
+      <section class="meal">
+        <form class="whole" id="checkout-form">
+          <div class="gp1">
+            <div class="active">
+              <button>1</button>
+              <h3>How would you like your meal?</h3>
+            </div>
+            <div class="act">
+              <label class="flex" for="fulfillment-pickup">
+                <div>
+                  <p>Pickup</p>
+                  <p>Fresh from our own</p>
+                </div>
+                <input
+                  type="radio"
+                  id="fulfillment-pickup"
+                  name="delivery"
+                  value="pickup"
+                  required
+                />
+              </label>
+              <label class="flex" for="fulfillment-delivery">
+                <div>
+                  <p>Delivery</p>
+                  <p>Straight to your door</p>
+                </div>
+                <input
+                  type="radio"
+                  id="fulfillment-delivery"
+                  name="delivery"
+                  value="delivery"
+                  required
+                />
+              </label>
+            </div>
+            <fieldset id="pickup-details" class="fulfillment-details" hidden disabled>
+              <div class="mama">
+                <h4>Mama's Pizza</h4>
+                <p>Addis Ababa, Ethiopia</p>
+              </div>
+              <div class="sel">
+                <label for="pickup-time">Pickup time</label>
+                <select id="pickup-time" name="pickup_time" required>
+                  <option value="asap" selected>ASAP · 20–30 minutes</option>
+                  <option value="15:00">Today · 3:00 PM</option>
+                  <option value="15:30">Today · 3:30 PM</option>
+                  <option value="16:00">Today · 4:00 PM</option>
+                </select>
+              </div>
+              <p class="hint">
+                We'll send you a message when your order is ready.
+              </p>
+            </fieldset>
+            <fieldset id="delivery-details" class="fulfillment-details" hidden disabled>
+              <legend>Delivery address</legend>
+              <div class="delivery-address">
+                <div class="grid">
+                  <label for="delivery-street">Street address</label>
+                  <input
+                    id="delivery-street"
+                    name="delivery_street"
+                    type="text"
+                    autocomplete="address-line1"
+                    required
+                  />
+                </div>
+                <div class="grid">
+                  <label for="delivery-apartment">Apartment, suite, etc. (optional)</label>
+                  <input
+                    id="delivery-apartment"
+                    name="delivery_apartment"
+                    type="text"
+                    autocomplete="address-line2"
+                  />
+                </div>
+                <div class="grid">
+                  <label for="delivery-city">City</label>
+                  <input
+                    id="delivery-city"
+                    name="delivery_city"
+                    type="text"
+                    autocomplete="address-level2"
+                    required
+                  />
+                </div>
+                <div class="grid">
+                  <label for="delivery-region">Region</label>
+                  <input
+                    id="delivery-region"
+                    name="delivery_region"
+                    type="text"
+                    autocomplete="address-level1"
+                    required
+                  />
+                </div>
+                <div class="grid">
+                  <label for="delivery-postal-code">Postal code (optional)</label>
+                  <input
+                    id="delivery-postal-code"
+                    name="delivery_postal_code"
+                    type="text"
+                    autocomplete="postal-code"
+                  />
+                </div>
+              </div>
+              <p class="hint">
+                We'll send delivery updates to your mobile number.
+              </p>
+            </fieldset>
+          </div>
+          <div class="details">
+            <div class="active">
+              <button>2</button>
+              <h3>A few details for the kitchen</h3>
+            </div>
+            <p class="grey">
+              No account needed. Just the details to keep you in the loop.
+            </p>
+            <div class="info">
+              <div class="grid">
+                <label for="checkout-first-name">First Name</label>
+                <input id="checkout-first-name" name="first_name" type="text" autocomplete="given-name" placeholder="First name" required />
+              </div>
+              <div class="grid">
+                <label for="checkout-last-name">Last Name</label>
+                <input id="checkout-last-name" name="last_name" type="text" autocomplete="family-name" placeholder="Last name" required />
+              </div>
+              <div class="grid">
+                <label for="checkout-email">Email address</label>
+                <input id="checkout-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
+              <div class="grid">
+                <label for="checkout-phone">Mobile Number</label>
+                <input id="checkout-phone" name="phone" type="tel" autocomplete="tel" placeholder="+251 9XX XXX XXX" required />
+              </div>
+            </div>
+            <p class="grey">
+              Your receipt goes to your email. Pickup updates go to your phone.
+            </p>
+          </div>
+          <div class="payment">
+            <div class="active">
+              <button>3</button>
+              <h3>Payment method</h3>
+            </div>
+            <p class="grey">
+              Choose a payment method. This demo does not process payments.
+            </p>
+            <fieldset class="payment-methods">
+              <legend>Select one method</legend>
+              <label class="payment-option" for="payment-telebirr">
+                <span>
+                  <strong>Telebirr</strong>
+                  <small>Mobile money</small>
+                </span>
+                <input
+                  type="radio"
+                  id="payment-telebirr"
+                  name="payment"
+                  value="telebirr"
+                  data-payment-label="Telebirr"
+                  required
+                />
+              </label>
+              <label class="payment-option" for="payment-cbe-birr">
+                <span>
+                  <strong>CBE Birr</strong>
+                  <small>Mobile wallet</small>
+                </span>
+                <input
+                  type="radio"
+                  id="payment-cbe-birr"
+                  name="payment"
+                  value="cbe_birr"
+                  data-payment-label="CBE Birr"
+                  required
+                />
+              </label>
+              <label class="payment-option" for="payment-cash">
+                <span>
+                  <strong>Cash on delivery</strong>
+                  <small>Pay when your order arrives</small>
+                </span>
+                <input
+                  type="radio"
+                  id="payment-cash"
+                  name="payment"
+                  value="cash_on_delivery"
+                  data-payment-label="Cash on delivery"
+                  required
+                />
+              </label>
+              <label class="payment-option" for="payment-bank-transfer">
+                <span>
+                  <strong>Bank transfer</strong>
+                  <small>Transfer instructions are not available in this demo</small>
+                </span>
+                <input
+                  type="radio"
+                  id="payment-bank-transfer"
+                  name="payment"
+                  value="bank_transfer"
+                  data-payment-label="Bank transfer"
+                  required
+                />
+              </label>
+            </fieldset>
+          </div>
+          <div class="any">
+            <h3>Anything we should know?</h3>
+            <div class="anything">
+              <label for="order-notes"><strong>Order notes (optional)</strong></label>
+              <input id="order-notes" name="order_notes" type="text" placeholder="Add a note for our team" />
+            </div>
+            <p class="grey">
+              For food allergies, please call +251 9XX XXX XXX before placing your
+              order.
+            </p>
+          </div>
+        </form>
+        <section id="checkout-review" class="checkout-review" aria-labelledby="review-heading" aria-live="polite" hidden>
+          <div class="review-box">
+            <div class="review-box-head">
+              <h2 id="review-heading">Your perfect meal</h2>
+              <p>A little Italy, made just for you.</p>
+              <small>Review your order before continuing.</small>
+            </div>
+            <div class="review-card review-order-card">
+              <h3>Order</h3>
+              <div id="review-meal-summary"></div>
+              <div id="review-order-items"></div>
+              <div class="line">
+                <p>Subtotal</p>
+                <p id="review-subtotal">$0.00</p>
+              </div>
+              <p class="po">Taxes and any delivery fee are calculated at checkout.</p>
+            </div>
+            <div class="review-card">
+              <h3>Pickup or delivery</h3>
+              <p id="review-fulfillment"></p>
+            </div>
+            <div class="review-card">
+              <h3>Contact details</h3>
+              <p id="review-customer"></p>
+              <p id="review-contact"></p>
+            </div>
+            <div class="review-card">
+              <h3>Payment method</h3>
+              <p id="review-payment"></p>
+              <p class="review-notice">No payment has been processed and no order has been placed.</p>
+            </div>
+            <div class="review-card" id="review-notes-card" hidden>
+              <h3>Order notes</h3>
+              <p id="review-notes"></p>
+            </div>
+            <button type="button" class="review-edit" id="review-back">Back to edit details</button>
+          </div>
+        </section>
+        <div id="checkout-sidebar">
+          <div class="sides">
+            <div class="side">
+              <div class="new">
+                <h1>Your perfect meal</h1>
+                <p>A little Italy, made just for you.</p>
+              </div>
+
+              <div class="try">
+                <div class="no">
+                  <p id="tryp">Your order</p>
+                  <p id="item-count">0 items</p>
+                </div>
+                <div id="meal-summary"></div>
+                <div id="order-items"></div>
+              </div>
+
+              <!-- Empty order message -->
+              <div id="empty-order">
+                <p>Your order is empty.</p>
+                <p>Return to your meal to add pizzas, sides, or drinks.</p>
+              </div>
+
+              <div class="in">
+                <div class="line">
+                  <p>Subtotal</p>
+                  <p id="subtotal">$0.00</p>
+                </div>
+                <p class="po">
+                  Taxes and any delivery fee are calculated at checkout.
+                </p>
+                <button class="last" id="checkout-btn">
+                  Review order details
+                </button>
+                <p class="cho">Check your order and payment method in the review step.</p>
+              </div>
+            </div>
+          </div>
+          <div class="side2">
+            <h3>A real person, a little help.</h3>
+            <p>Questions about your order? Give our team a call.</p>
+            <p id="num">+251 9XX XXX XXX</p>
+          </div>
+        </div>
+      </section>
+      <footer class="footer">
+        <div class="gp2">
+          <div class="fo">
+            <div class="logo1">
+              <img src="pizza (1) (1).png" alt="logo" />
+              <h2>Mama's <span>Pizza</span></h2>
+            </div>
+            <p>Handmade pizza. Full hearts. Good times around the table.</p>
+            <div class="social-icons">
+              <a href="https://facebook.com/">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="https://instagram.com/">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div class="sec">
+            <h3>Explore</h3>
+            <p>Home</p>
+            <p>Menu</p>
+            <p>About</p>
+            <p>contact</p>
+          </div>
+          <div class="third">
+            <h3>COME ON OVER</h3>
+            <p>Addis Ababa, Ethiopia</p>
+            <p>+251 9XX XXX XXX</p>
+            <p>ciao@mamaspizza.example</p>
+          </div>
+          <div class="fourth">
+            <h3>FRESH FROM THE OVEN</h3>
+            <p>Mon-Thu 12-9pm</p>
+            <p>Fri-Sat 12-10pm</p>
+            <p>Sunday 12-8pm</p>
+            <p id="single">There's always a seat.</p>
+          </div>
+        </div>
+        <div class="foot">
+          <p>© 2026 Mama’s Pizza. Made with amore.</p>
+          <p>Illustrative restaurant concept. Not a real business</p>
+        </div>
+      </footer>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
